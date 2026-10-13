@@ -1,6 +1,7 @@
 # Time-scaled phylogenies reveal greater fitness of clade 2.3.4.4b hemagglutinin lineages than preceding and co-circulating A/goose/Guangdong/1/1996-like H5Nx highly pathogenic avian influenza viruses
 
-Authors: Xiaoyu Yu
+Authors: Xiaoyu Yu, Hui-Ling Yen
+
 Affiliation: School of Public Health, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China
 
 ### Abstract
